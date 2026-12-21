@@ -22,7 +22,7 @@
   <parent>
     <artifactId>maven-exo-parent-pom</artifactId>
     <groupId>org.exoplatform</groupId>
-    <version>30-M05</version>
+    <version>31-M01</version>
     <relativePath />
   </parent>
   <groupId>org.exoplatform.platform.distributions</groupId>
